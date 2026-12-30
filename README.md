@@ -1,9 +1,5 @@
 <!-- Header -->
 <p align="center">
-  <img src="./header.svg" alt="Nguyen Duc Vu - Backend &amp; DevOps" width="100%"/>
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+duczu;IT+Student+%40+UTC+Hanoi;Backend+%7C+Go+%2B+PostgreSQL;Learning+Docker%2C+Nginx+%26+CI%2FCD;code+%E2%86%92+ship+%E2%86%92+monitor+%E2%86%92+repeat" alt="Typing animation"/>
 </p>
 
