@@ -1,15 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:0f2027,100:2c5364&text=Nguyen%20Duc%20Vu&fontColor=00ff9c&fontSize=38&fontAlignY=42&desc=Backend%20%26%20DevOps%20%7C%20build%20-%3E%20ship%20-%3E%20monitor&descAlignY=72&descSize=16" alt="Nguyen Duc Vu - Backend & DevOps"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Nguyen%20Duc%20Vu&fontColor=00ff9c&fontSize=52&fontAlignY=38&desc=Backend%20%26%20DevOps&descAlignY=58&descSize=20&animation=twinkling" alt="Nguyen Duc Vu - Backend & DevOps" width="100%"/>
 </p>
 
-```bash
-$ whoami
-duczu — Sinh viên CNTT @ University of Transport and Communications (Hà Nội)
-
-$ curl -s localhost:8080/health
-{ "status": "UP", "coffee": "required", "learning": true }
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+duczu;IT+Student+%40+UTC+Hanoi;Backend+%7C+Go+%2B+PostgreSQL;Learning+Docker%2C+Nginx+%26+CI%2FCD;code+%E2%86%92+ship+%E2%86%92+monitor+%E2%86%92+repeat" alt="Typing animation"/>
+</p>
 
 ---
 
@@ -24,71 +20,50 @@ services:
       BORN: 2006
       SCHOOL: "University of Transport and Communications"
       LOCATION: "Ha Noi | Quang Binh"
+      HOBBIES: "coding, movies, comics"
     command: ["code", "test", "deploy", "repeat"]
-    depends_on:
-      - curiosity
-      - movies
-      - comics
     restart: always
-
-  curiosity:
-    image: curiosity:latest
-  movies:
-    image: movies:latest
-  comics:
-    image: comics:latest
-```
-
----
-
-## 🔁 Pipeline của mình
-
-```mermaid
-flowchart LR
-    A[💡 Idea] --> B[💻 Code] --> C[🧪 Test] --> D[📦 Build] --> E[🚀 Deploy] --> F[📈 Monitor]
-    F -->|bug?| B
 ```
 
 ---
 
 ## ⚒️ Tech Stack
 
-**Backend**
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,js,c,cpp,postgres,postman" alt="Go, JavaScript, C, C++, PostgreSQL, Postman"/>
+| Layer | Tools |
+|:---:|:---:|
+| **Backend** | <img src="https://skillicons.dev/icons?i=go,js,c,cpp,postgres,postman" alt="Go, JavaScript, C, C++, PostgreSQL, Postman"/> |
+| **Workflow** | <img src="https://skillicons.dev/icons?i=git,github,vscode,discord" alt="Git, GitHub, VS Code, Discord"/> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css" alt="HTML, CSS"/> |
+| **DevOps** *(đang học)* | <img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,redis,githubactions" alt="Linux, Bash, Docker, Nginx, Redis, GitHub Actions"/> |
 
-**Tools & Workflow**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,discord" alt="Git, GitHub, VS Code, Discord"/>
-
-**Frontend (đủ dùng)**
-
-<img src="https://skillicons.dev/icons?i=html,css" alt="HTML, CSS"/>
-
-**DevOps — đang học**
-
-<img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,redis,githubactions" alt="Linux, Bash, Docker, Nginx, Redis, GitHub Actions"/>
+</div>
 
 ---
 
-## 🗺️ Roadmap
+## 📊 Metrics
 
-```diff
-+ REST API với Go + PostgreSQL
-! Đóng gói service bằng Docker
-! CI/CD với GitHub Actions
-! Reverse proxy với Nginx, caching với Redis
-- Deploy vào chiều thứ Sáu
-```
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ngduczu&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
 
----
-
-## 📊 GitHub Wrapped 2026
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ngduczu&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
+</p>
 
 <p align="center">
   <a href="https://git-wrapped.com/2026/Ngduczu">
     <img src="https://git-wrapped.com/api/github/wrapped-card?username=Ngduczu&theme=1" alt="@Ngduczu's GitHub Wrapped 2026"/>
   </a>
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ngduczu/Ngduczu/output/snake-dark.svg" alt="Snake eating contributions" width="100%"/>
 </p>
 
 ---
@@ -104,11 +79,9 @@ flowchart LR
   </a>
 </p>
 
----
-
-<p align="center"><code>// TODO: fix bugs</code><br/><code>// FIXME: my heart belongs to you</code></p>
+<p align="center"><code>// FIXME: my heart belongs to you</code></p>
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f2027,100:2c5364&section=footer&desc=Welcome%20to%20DucZu%27s%20GitHub&descAlignY=70&descSize=16&fontColor=00ff9c" alt="Welcome to DucZu's GitHub"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:0f2027,50:203a43,100:2c5364&section=footer&animation=twinkling" alt="footer" width="100%"/>
 </p>
