@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Nguyen%20Duc%20Vu&fontColor=00ff9c&fontSize=52&fontAlignY=38&desc=Backend%20%26%20DevOps&descAlignY=58&descSize=20&animation=twinkling" alt="Nguyen Duc Vu - Backend & DevOps" width="100%"/>
+  <img src="./header.svg" alt="Nguyen Duc Vu - Backend &amp; DevOps" width="100%"/>
 </p>
 
 <p align="center">
@@ -83,5 +83,5 @@ services:
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:0f2027,50:203a43,100:2c5364&section=footer&animation=twinkling" alt="footer" width="100%"/>
+  <img src="./footer.svg" alt="footer" width="100%"/>
 </p>
